@@ -6,6 +6,7 @@ import AddProjectModel from './AddProjectModel';
 import { useDispatch, useSelector } from 'react-redux';
 import { useLocation } from 'react-router-dom';
 import ZohoIntegration from './zoho/ZohoIntegration';
+import ProjectIssues from './ProjectIssues';
 
 const ProjectTab = () => {
   // State to manage modal visibility
@@ -80,6 +81,19 @@ const ProjectTab = () => {
                     </li>
                     <li className="nav-item">
                       <a
+                        className={`nav-link ${activeTab === 'issues' ? 'active' : ''}`}
+                        href="#issues"
+                        role="tab"
+                        onClick={(e) => {
+                          e.preventDefault();
+                          setActiveTab('issues');
+                        }}
+                      >
+                        Issues
+                      </a>
+                    </li>
+                    <li className="nav-item">
+                      <a
                         className={`nav-link ${activeTab === 'zoho' ? 'active' : ''}`}
                         href="#zoho"
                         role="tab"
@@ -97,6 +111,10 @@ const ProjectTab = () => {
                     {activeTab === 'projects' ? (
                       <div className="tab-pane active" id="home1" role="tabpanel">
                         <ProjectsList data={projList?.rows} />
+                      </div>
+                    ) : activeTab === 'issues' ? (
+                      <div className="tab-pane active" role="tabpanel">
+                        <ProjectIssues />
                       </div>
                     ) : (
                       <div className="tab-pane active" role="tabpanel">

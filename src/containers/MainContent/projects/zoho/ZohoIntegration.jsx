@@ -786,7 +786,7 @@ const ZohoIntegration = () => {
           <p className="text-muted">
             How each Zoho status becomes a WebTracker status. "Used when
             sending" picks the Zoho status used for a WebTracker status.
-            Statuses appear here after the first sync of projects or tasks.
+            Statuses appear here after the first sync of projects, tasks or issues.
           </p>
           {maps.length ? (
             <table className="table table-sm">
@@ -811,7 +811,7 @@ const ZohoIntegration = () => {
                           saveMap(m, e.target.value, !!m.isDefaultForPush)
                         }
                       >
-                        {(m.entityType === 'TASK' ? task : proj).map((v) => (
+                        {(m.entityType === 'PROJECT' ? proj : task).map((v) => (
                           <option key={v}>{v}</option>
                         ))}
                       </select>

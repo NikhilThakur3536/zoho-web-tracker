@@ -42,6 +42,7 @@ export const NAMES = {
   PROJECT_MEMBER: 'Project members',
   TASKLIST: 'Task lists',
   TASK: 'Tasks',
+  ISSUE: 'Issues',
   COMMENT: 'Comments',
   ATTACHMENT: 'Task files',
   TIMELOG: 'Time logs',
@@ -52,6 +53,7 @@ export const LINK_TYPES = [
   'PROJECT_MEMBER',
   'TASKLIST',
   'TASK',
+  'ISSUE',
   'COMMENT',
   'ATTACHMENT',
   'TIMELOG',
@@ -61,6 +63,7 @@ export const PUSH_TYPES = [
   'PROJECT',
   'TASKLIST',
   'TASK',
+  'ISSUE',
   'COMMENT',
 ];
 
