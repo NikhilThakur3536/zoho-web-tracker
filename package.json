@@ -25,6 +25,7 @@
     "mdbreact": "^5.2.0",
     "moment": "^2.29.4",
     "moment-timezone": "^0.5.48",
+    "prop-types": "^15.8.1",
     "react": "^18.2.0",
     "react-apexcharts": "^1.7.0",
     "react-bootstrap": "^2.9.0",
